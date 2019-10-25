@@ -1,5 +1,4 @@
-
-    Raspberry pi 2B with 7 inch touchscreen and usb wifi dongle connected, keyboard and mouse optional
+  Raspberry pi 2B with 7 inch touchscreen and usb wifi dongle connected, keyboard and mouse optional
 
 use balenaEtcher to put raspbian on a micro SD card (I used raspbian 10 buster with desktop but not extra programs)
 power on pi     should autologin to desktop

@@ -1,4 +1,6 @@
-  Raspberry pi 2B with 7 inch touchscreen and usb wifi dongle connected, keyboard and mouse optional
+I used a Raspberry Pi model 4B with 4GB ram and the 7 inch pi touchscreen
+you can use a remote desktop connection so no keyboard or mouse is necessary
+
 
 use balenaEtcher to put raspbian on a micro SD card (I used raspbian 10 buster with desktop but not extra programs)
 power on pi     should autologin to desktop

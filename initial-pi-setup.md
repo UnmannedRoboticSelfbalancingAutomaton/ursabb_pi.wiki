@@ -3,6 +3,9 @@ I used a Raspberry Pi model 4B with 4GB ram, IR sensitive Arducam camera, and th
 you can use a remote desktop connection so no keyboard or mouse is necessary
 
 use balenaEtcher to put raspbian on a micro SD card (I used raspbian 10 buster with desktop but not extra programs)
+
+_actuallyI used raspbian with recommended programs since the lite version wasn't booting, then I deleted the extra programs_
+
 power on pi     should autologin to desktop (might take some time the first time)
 
 skip setup screen
@@ -18,9 +21,9 @@ press ok, reboot
 use vnc to connect to the pi from your computer so now you have a keyboard (ip address in taskbar) (pi, raspberry)
 
 under startmenu/preferences/raspberry pi configuration again
-  change location and language, change password to sert2521, change hostname to ursapi, restart
+  change location and language, change password (what do you think it is?), change hostname to ursapi, restart
 
-re sign into the vnc viewer with pi, sert2521
+re sign into the vnc viewer with pi, new password
 
 a line starting with $ means you should put it into a terminal
 
@@ -34,14 +37,14 @@ $ sudo apt-get clean
 $ sudo nano /boot/config.txt
   scroll to the very bottom and add a line:
     display_rotate=3
-  Ctrl-X     y (save file)
+  Ctrl-X     y, enter (save file)
 $ reboot
 
 ### rotating the touchscreen inputs 270 degrees too
 
 $ sudo apt-get install xinput
 
-  A couple commands will need to get run on every startup
+  A couple commands will need to get run on every startup (the following steps make it happen automatically)
 
 $ sudo nano /etc/xdg/lxsession/LXDE-pi/autostart
 add following line to end of file and save:

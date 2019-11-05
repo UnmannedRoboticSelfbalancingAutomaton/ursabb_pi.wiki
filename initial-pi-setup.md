@@ -1,12 +1,12 @@
 I used a Raspberry Pi model 4B with 4GB ram, IR sensitive Arducam camera, and the 7 inch pi touchscreen for URSABB
 
-you can use a remote desktop connection so no keyboard or mouse is necessary
-
 use balenaEtcher to put raspbian on a micro SD card (I used raspbian 10 buster with desktop but not extra programs)
 
-_actuallyI used raspbian with recommended programs since the lite version wasn't booting, then I deleted the extra programs_
-
 power on pi     should autologin to desktop (might take some time the first time)
+
+_the first time I powered on the pi, you may need a keyboard, mouse, and monitor setup, since the pi screen wasn't working for me with Buster-recommended programs_
+
+_I did the commands: $ sudo apt-get update   $ sudo apt-get upgrade    and then rebooted and didn't need an hdmi monitor anymore
 
 skip setup screen
 
@@ -21,7 +21,7 @@ press ok, reboot
 use vnc to connect to the pi from your computer so now you have a keyboard (ip address in taskbar) (pi, raspberry)
 
 under startmenu/preferences/raspberry pi configuration again
-  change location and language, change password (what do you think it is?), change hostname to ursapi, restart
+  change location and language, change password, change hostname to ursapi, restart
 
 re sign into the vnc viewer with pi, new password
 
@@ -34,6 +34,11 @@ $ sudo apt-get clean
 
 
 ## rotating the screen 270 degrees
+
+with the raspberry pi 4, I used preferences>screen configuration and set dsi-1's orientation to left
+
+Pi 2:
+
 $ sudo nano /boot/config.txt
   scroll to the very bottom and add a line:
     display_rotate=3
@@ -42,7 +47,11 @@ $ reboot
 
 ### rotating the touchscreen inputs 270 degrees too
 
+for pi 2:
+
 $ sudo apt-get install xinput
+
+pi 4 seems to have xinput
 
   A couple commands will need to get run on every startup (the following steps make it happen automatically)
 
